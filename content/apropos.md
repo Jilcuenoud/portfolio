@@ -7,6 +7,7 @@
 :align: left
 ```
 
+
 Je suis étudiante en troisième année de Bachelor en géosciences et environnement à l’Université de Lausanne (UNIL), avec une spécialisation en sciences aquatiques.
 
 Je m’intéresse particulièrement aux enjeux environnementaux, à la gestion des ressources naturelles et aux stratégies de durabilité. Au cours de ma formation, j’ai développé des compétences en analyse de données environnementales, en géoinformatique et en cartographie, qui me permettent d’explorer et de mieux comprendre les problématiques environnementales à différentes échelles.
