@@ -149,4 +149,5 @@ Cette étude constitue néanmoins une première approche intéressante pour iden
 
 ## Annexe — Chaîne de prétraitements
 
-![Chaîne de prétraitements](img/chaine_pretraitements_total.png)
+![Schéma de la chaîne de prétraitements](img/chaine_pretraitements_total.png)
+
