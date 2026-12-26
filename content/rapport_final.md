@@ -153,7 +153,7 @@ L'ensemble des données, le notebook Python, le schéma de
 prétraitements et les instructions permettant de reproduire
 ce projet sont disponibles dans le dossier ci-dessous.
 
-[Télécharger le dossier complet du projet (.zip)]([COLLER_LE_LIEN_ONEDRIVE_ICI](https://unils-my.sharepoint.com/:u:/r/personal/jil_cuenoud_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjil%5Fcuenoud%5Funil%5Fch%2FDocuments%2FCuenoud%5FJil%5Fprojet%2Ezip&parent=%2Fpersonal%2Fjil%5Fcuenoud%5Funil%5Fch%2FDocuments&share=cQrTlFqNCUmURYcPimneCynyEgUD%2DTduYF0hHj5jpZTAqbaWuw))
+[Télécharger le dossier complet du projet (.zip)](https://unils-my.sharepoint.com/:u:/r/personal/jil_cuenoud_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjil%5Fcuenoud%5Funil%5Fch%2FDocuments%2FCuenoud%5FJil%5Fprojet%2Ezip&parent=%2Fpersonal%2Fjil%5Fcuenoud%5Funil%5Fch%2FDocuments&share=cQrTlFqNCUmURYcPimneCynyEgUD%2DTduYF0hHj5jpZTAqbaWuw)
 
 ## Annexe — Chaîne de prétraitements
 
