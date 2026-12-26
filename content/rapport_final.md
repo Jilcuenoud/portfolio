@@ -60,7 +60,7 @@ Je compare finalement deux modèles de classification, la régression logistique
 
 La carte du bruit routier nocturne montre une répartition inégale des nuisances sur le territoire de Vevey. Les niveaux les plus élevés, dépassant localement 60 dB(A), se concentrent principalement le long des grands axes routiers. À l'inverse, le sud-ouest de la commune présente des niveaux de bruit plus faibles.
 
-**[Insérer la carte du bruit routier nocturne à 10 m]**
+![Répartition du bruit routier nocturne](img/carte_bruit_10m.png)
 
 *Figure 1 — Répartition spatiale du bruit routier nocturne à Vevey.*
 
@@ -68,7 +68,7 @@ La carte du bruit routier nocturne montre une répartition inégale des nuisance
 
 Les corrélations obtenues pour les routes de 3 m et de 4 m sont très faibles. En revanche, la transformation logarithmique améliore la corrélation pour les routes de 6 m, qui passe de −0,127 à −0,357, ainsi que pour les routes de transit, où elle passe de −0,099 à −0,262.
 
-**[Insérer le graphique des corrélations de Pearson]**
+![Corrélations de Pearson](img/graphique_correlations.png)
 
 *Figure 2 — Comparaison des corrélations entre le bruit et les distances brutes et logarithmiques.*
 
@@ -90,7 +90,7 @@ La principale difficulté concerne la classe de bruit moyen, pour laquelle la r�
 
 ### 3.4 Prédictions spatiales
 
-**[Insérer les deux cartes de référence et des prédictions]**
+![Comparaison des classes de bruit de référence et prédites](img/carte_bruit_vevey_final.png)
 
 *Figure 3 — Comparaison des classes de bruit routier nocturne de référence et des classes prédites par la régression logistique.*
 
@@ -129,7 +129,7 @@ L'écart-type du bruit à l'intérieur des cellules est en moyenne de 2,93 dB(A)
 
 ### 4.4 Limites du modèle
 
-**[Insérer la carte des résidus]**
+![Répartition spatiale des résidus](img/carte_residus.png)
 
 *Figure 4 — Répartition spatiale des résidus de la régression logistique sur le jeu de test.*
 
@@ -146,3 +146,7 @@ Les résultats de cette étude montrent que la distance aux routes, notamment au
 Avec seulement deux variables explicatives, la régression logistique parvient à reproduire certaines structures spatiales du bruit. Cependant, son exactitude de 41,7 % montre que la distance aux routes ne suffit pas à elle seule pour prédire précisément les niveaux de bruit.
 
 Cette étude constitue néanmoins une première approche intéressante pour identifier les secteurs qui mériteraient des analyses plus approfondies, notamment dans une perspective d'aménagement urbain et d'amélioration du cadre de vie des habitants.
+
+## Annexe — Chaîne de prétraitements
+
+![Chaîne de prétraitements](img/chaine_pretraitements_total.png)
