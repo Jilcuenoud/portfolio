@@ -16,7 +16,7 @@ Je formule trois hypothèses :
 - **H2 :** La transformation logarithmique des distances permet de mieux représenter cette relation.
 - **H3 :** Les routes de grande largeur et les routes de transit présentent une relation plus forte entre le bruit et la distance.
 
-Pour répondre à cette question, je compare deux modèles de classification, puis je réalise deux cartes: celle des classes de bruit prédites et celle des classes de référence.
+Pour répondre à cette question, je compare deux modèles de classification, puis je réalise deux cartes : une carte avec les classes de bruit nocturne prédites par mon modèle et une carte avec les classes de bruit nocturne de référence.
 
 À travers ce rapport, je souhaite également identifier les secteurs les plus exposés au bruit et ouvrir la discussion sur les possibilités d'amélioration du cadre de vie des habitants dans une perspective d'aménagement urbain.
 
@@ -32,7 +32,7 @@ Pour réaliser ce projet, j'utilise trois géodonnées disponibles publiquement,
 | Réseau routier (lignes) | [swisstopo – swissTLM3D, 2026](https://www.swisstopo.admin.ch/de/landschaftsmodell-swisstlm3d) | 0,2 à 1,5 m |
 | Bruit routier nocturne (raster) | [OFEV – sonBASE, état 2021](https://www.bafu.admin.ch/fr/bruit-donnees-sig) | Résolution de 10 × 10 m |
 
-Les limites communales permettent de délimiter ma zone d'étude, tandis que le réseau routier me permet de calculer les variables explicatives. Le raster du bruit routier nocturne constitue ma donnée de référence. Celui-ci représente des niveaux sonores calculés et non des mesures réalisées directement sur le terrain. Sa résolution spatiale ne renseigne donc pas sur sa précision acoustique.
+Les limites communales permettent de délimiter ma zone d'étude, tandis que le réseau routier me permet de calculer les variables explicatives. Le raster du bruit routier nocturne constitue ma donnée de référence. 
 
 ### 2.2 Chaîne de prétraitements
 
@@ -117,7 +117,7 @@ Le raster du bruit routier nocturne possède une résolution de 10 m, mais son i
 | Régression logistique | 41,7 % | [28,4 % ; 50,7 %] |
 | Forêt aléatoire | 39,5 % | [19,2 % ; 56,1 %] |
 
-L'intervalle de confiance de la différence d'exactitude entre les deux modèles est compris entre −10,4 et +14,6 points de pourcentage. Comme cet intervalle contient zéro, je ne peux pas conclure que l'un des modèles est significativement meilleur que l'autre. Je conserve donc la régression logistique en raison de sa simplicité.
+L'intervalle de confiance de la différence d'exactitude entre les deux modèles est compris entre −10,4 et +14,6 points de pourcentage. Comme cet intervalle contient zéro, je ne peux pas conclure que l'un des modèles est significativement meilleur que l'autre. Je choisi de conserver la régression logistique.
 
 Ces intervalles restent relativement larges, ce qui peut notamment s'expliquer par le faible nombre de blocs spatiaux dans le jeu de test.
 
@@ -131,7 +131,7 @@ L'écart-type du bruit à l'intérieur des cellules est en moyenne de 2,93 dB(A)
 
 ![Répartition spatiale des résidus](img/carte_residus.png)
 
-*Figure 4 — Répartition spatiale des résidus de la régression logistique sur le jeu de test.*
+*Figure 4 — Répartition spatiale des résidus de la régression logistique sur le jeu de test. Le calcul du résidu est : classe de référence - classe moyenne prédit. Bleu : surestimation du bruit routier nocturne par le modèle. Rouge : sous-estimation du bruit routier nocturne par le modèle. Blanc : faible écart entre la classe de référence et la classe moyenne prédite.*
 
 La carte des résidus montre que les erreurs ne sont pas réparties uniformément sur le territoire.
 
