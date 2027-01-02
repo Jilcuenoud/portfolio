@@ -62,7 +62,7 @@ La carte du bruit routier nocturne montre une répartition inégale des nuisance
 
 ![Répartition du bruit routier nocturne](img/carte_bruit_10m.png)
 
-*Figure 1 — Répartition spatiale du bruit routier nocturne à Vevey.*
+*Figure 1: Répartition spatiale du bruit routier nocturne à Vevey.*
 
 ### 3.2 Relation entre le bruit et la distance aux routes
 
@@ -70,7 +70,7 @@ Les corrélations obtenues pour les routes de 3 m et de 4 m sont très faibles. 
 
 ![Corrélations de Pearson](img/graphique_correlations.png)
 
-*Figure 2 — Comparaison des corrélations entre le bruit et les distances brutes et logarithmiques.*
+*Figure 2: Comparaison des corrélations entre le bruit et les distances brutes et logarithmiques.*
 
 Ces résultats soutiennent partiellement mes deux premières hypothèses et vont également dans le sens de la troisième. Le bruit tend à diminuer avec l'éloignement des routes de 6 m et des routes de transit, mais les corrélations obtenues restent limitées.
 
@@ -92,7 +92,7 @@ La principale difficulté concerne la classe de bruit moyen, pour laquelle la r�
 
 ![Comparaison des classes de bruit de référence et prédites](img/carte_bruit_vevey_final.png)
 
-*Figure 3 — Comparaison des classes de bruit routier nocturne de référence et des classes prédites par la régression logistique.*
+*Figure 3: Comparaison des classes de bruit routier nocturne de référence et des classes prédites par la régression logistique.*
 
 Malgré une exactitude de 41,7 % sur le jeu de test, je trouve intéressant de constater que le modèle parvient à reproduire certaines structures spatiales avec seulement deux variables explicatives.
 
@@ -131,7 +131,7 @@ L'écart-type du bruit à l'intérieur des cellules est en moyenne de 2,93 dB(A)
 
 ![Répartition spatiale des résidus](img/carte_residus.png)
 
-*Figure 4 — Répartition spatiale des résidus de la régression logistique sur le jeu de test. Le calcul du résidu est : classe de référence - classe moyenne prédit. Bleu : surestimation du bruit routier nocturne par le modèle. Rouge : sous-estimation du bruit routier nocturne par le modèle. Blanc : faible écart entre la classe de référence et la classe moyenne prédite.*
+*Figure 4: Répartition spatiale des résidus de la régression logistique sur le jeu de test. Le calcul du résidu est : classe de référence - classe moyenne prédit. Bleu : surestimation du bruit routier nocturne par le modèle. Rouge : sous-estimation du bruit routier nocturne par le modèle. Blanc : faible écart entre la classe de référence et la classe moyenne prédite.*
 
 La carte des résidus montre que les erreurs ne sont pas réparties uniformément sur le territoire.
 
@@ -141,11 +141,11 @@ L'intégration des bâtiments, de l'intensité du trafic et de la vitesse des v�
 
 ## 5. Conclusion
 
-Les résultats de cette étude montrent que la distance aux routes, notamment aux routes de 6 m et aux routes de transit, permet d'expliquer une partie de la répartition spatiale du bruit routier nocturne à Vevey. La transformation logarithmique améliore cette relation.
+Les résultats de cette recherche montrent que la distance aux routes, notamment aux routes de 6 m et aux routes de transit, permet d'expliquer une partie de la répartition spatiale du bruit routier nocturne à Vevey. La transformation logarithmique améliore cette relation.
 
 Avec seulement deux variables explicatives, la régression logistique parvient à reproduire certaines structures spatiales du bruit. Cependant, son exactitude de 41,7 % montre que la distance aux routes ne suffit pas à elle seule pour prédire précisément les niveaux de bruit.
 
-Cette étude constitue néanmoins une première approche intéressante pour identifier les secteurs qui mériteraient des analyses plus approfondies, notamment dans une perspective d'aménagement urbain et d'amélioration du cadre de vie des habitants.
+Ce projet constitue néanmoins une première approche intéressante pour identifier les secteurs qui mériteraient des analyses plus approfondies, notamment dans une perspective d'aménagement urbain et d'amélioration du cadre de vie des habitants.
 
 ## Téléchargement des données et reproductibilité
 
@@ -153,9 +153,13 @@ L'ensemble des données, le notebook Python, le schéma de
 prétraitements et les instructions permettant de reproduire
 ce projet sont disponibles dans le dossier ci-dessous.
 
-[Télécharger le dossier complet du projet (.zip)](https://unils-my.sharepoint.com/:u:/r/personal/jil_cuenoud_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjil%5Fcuenoud%5Funil%5Fch%2FDocuments%2FCuenoud%5FJil%5Fprojet%2Ezip&parent=%2Fpersonal%2Fjil%5Fcuenoud%5Funil%5Fch%2FDocuments&share=cQqlcmUTiIlOSIzfKPu%2DWo2GEgUDzN7SHED9ZJRO8KzO1AnAyw)
+[Lien vers le dossier complet du projet (.zip)](https://unils-my.sharepoint.com/:u:/r/personal/jil_cuenoud_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjil%5Fcuenoud%5Funil%5Fch%2FDocuments%2FCuenoud%5FJil%5Fprojet%2Ezip&parent=%2Fpersonal%2Fjil%5Fcuenoud%5Funil%5Fch%2FDocuments&share=cQqlcmUTiIlOSIzfKPu%2DWo2GEgUDzN7SHED9ZJRO8KzO1AnAyw)
 
-## Annexe — Chaîne de prétraitements
+## Utilisation d'intelligence artificielle
+
+Pour ce projet j'ai utilisé Chatgpt de cette façon: niveau minimal pour la recherche et la compréhension, collaboratif pour la programmation et la rédaction, et ponctuel pour la correction, selon la grille de l'UNIL.
+
+## Annexe: Chaîne de prétraitements
 
 ![Schéma de la chaîne de prétraitements](img/chaine_pretraitements_total.png)
 
